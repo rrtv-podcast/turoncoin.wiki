@@ -1,0 +1,6 @@
+The Turon Academy is not just an educational institution, it is a unique opportunity to become part of the elite of the future. In a world where technology and art are intertwined, we invite you to purchase a magnificent gift in the form of an NFT, which will become not only a symbol of your success, but also an authentic work of digital art.  
+
+
+Each NFT created within the walls of the Turon Academy is the result of the painstaking work of the best minds of our time. The visual elements embodied in the token reflect the richness of cultural heritage and innovative trends that we are actively developing. This is not just an image, it is the key to exclusive privileges: access to private events, participation in world-class workshops and the opportunity to influence the development of the academy.  
+By purchasing this NFT, you are investing not only in a digital asset, but also in your future. It will become your passport to the world of knowledge, innovation and inspiration, where every step is a new challenge and new opportunities.  
+Have time to become a part of the unique community that shapes tomorrow today. The Turon Academy is waiting for you – your ticket to the future starts here and now
